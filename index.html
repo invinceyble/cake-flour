@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧁</text></svg>"
+    />
+    <script src="script.js"></script>
+    <title>Cake Flour Calculator</title>
+  </head>
+  <body onload="calculate()">
+    <h1>How much cake flour do you need?</h1>
+    <form>
+      <label for="flour"></label><br />
+      <input
+        type="number"
+        id="flour"
+        name="flour"
+        value="500"
+        oninput="calculate()"
+      />grams<br />
+    </form>
+
+    <div class="column">
+      <p>All Purpose Flour: <span id="ap-flour"></span></p>
+    </div>
+    <div class="column">
+      <p>Cornflour: <span id="cornflour"></span></p>
+    </div>
+
+    <h3>Why does this website exist?</h3>
+    <p>
+      Lots of recipes on the internet tell you to simply scoop a cup of
+      all-purpose flour, discard 2 tablespoons of it, then add 2 tables of
+      cornflour. The problem is that I just want to make the exact amount of
+      cake flour that I need, and doing the maths every time is annoying.
+    </p>
+  </body>
+
+  <!-- Footer, etc. -->
+</html>
