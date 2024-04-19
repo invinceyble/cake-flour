@@ -137,6 +137,10 @@ body {
   }
 }
 
+.cake-icon {
+  margin: 0;
+}
+
 /* Needed to add padding against number controls added by WebKit browsers */
 /* https://stackoverflow.com/questions/32505389/how-can-i-add-padding-right-to-an-input-type-number-when-aligning-right */
 input::-webkit-outer-spin-button,
