@@ -1,4 +1,145 @@
-.column {
-  float: left;
-  width: 50%;
+:root {
+  --group-background: #f0f2fa;
+  --group-border: #e0e4f5;
+  --group-text: #757297;
+}
+
+.container,
+html,
+body {
+  height: 100%;
+  background: var(--page-background)
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-left: 10%;
+  padding-right: 10%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  width: 100%;
+  gap: 40px;
+}
+
+.content h1 {
+  font-size: 32pt;
+  text-align: center;
+}
+
+.input-container {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.result-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.result-item {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 10px;
+}
+
+.blurb {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  padding-bottom: 10px;
+  color: 4E4C67
+}
+
+.blurb h3 {
+  font-size: 12t;
+  margin-bottom: 4pt;
+}
+
+.blurb p {
+  font-size: 10pt;
+  margin-top: 0;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  width: 100%;
+
+  &>input {
+    text-align: right;
+    width: 100%;
+    line-height: 36px;
+    font-size: 18px;
+    padding: 8px 16px;
+    border: 1px solid var(--group-border);
+    border-radius: 10px 0 0 10px;
+    z-index: 1;
+  }
+
+  &>span {
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 16px;
+    line-height: 36px;
+    color: var(--group-text);
+    background: var(--group-background);
+    border: 1px solid var(--group-border);
+    border-radius: 0 10px 10px 0;
+    margin-left: -1px;
+  }
+}
+
+.result-group {
+  position: relative;
+  display: flex;
+  width: 100%;
+
+  :first-child {
+    width: 100%;
+    text-align: right;
+    padding: 8px 16px;
+    font-size: 16px;
+    line-height: 36px;
+    color: var(--group-text);
+    background: var(--group-background);
+    border: 1px solid var(--group-border);
+    border-radius: 10px 0 0 10px;
+  }
+
+  :last-child {
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 16px;
+    line-height: 36px;
+    color: var(--group-text);
+    background: var(--group-background);
+    border: 1px solid var(--group-border);
+    border-radius: 0 10px 10px 0;
+    margin-left: -1px;
+  }
+}
+
+/* Needed to add padding against number controls added by WebKit browsers */
+/* https://stackoverflow.com/questions/32505389/how-can-i-add-padding-right-to-an-input-type-number-when-aligning-right */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  margin-left: 8px;
 }
