@@ -60,7 +60,7 @@ body {
   gap: 10px;
 }
 
-.footer {
+.blurb {
   display: flex;
   width: 100%;
   flex-direction: column;
