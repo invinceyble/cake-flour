@@ -11,11 +11,12 @@
   <title>Cake Flour Calculator</title>
 </head>
 
-<body onload="calculate()">
+<body onload="init()">
   <div class="container">
     <div class="content">
       <div class="input-container">
-        <h1>🧁 How much cake flour do you need?</h1>
+        <h1 id="cake-icon" class="cake-icon"></h1>
+        <h1>How much cake flour do you need?</h1>
         <div class="input-group">
           <input type="number" id="flour" value="500" oninput="calculate()" />
           <span>grams</span>
